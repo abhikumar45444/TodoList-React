@@ -1,0 +1,91 @@
+body{
+    background-color: rgb(242, 242, 242);
+}
+
+.main-container{
+    background-color:white;
+    width:30rem; 
+    padding:2rem;
+    border-radius: 1rem;
+    box-shadow: 0.5rem 0.5rem 1rem rgb(214, 214, 214);
+}
+
+.inp-container{
+    display: flex;
+    justify-content: space-between;
+    gap:1rem;
+    margin-top: 2rem;
+    margin-bottom: 4rem;
+}
+
+.inp-txt{
+    width: 80%;
+    background-color: rgb(248, 248, 248);
+    border-style: none;
+    color: black;
+    padding: 1rem;
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.inp-txt:focus{
+    outline-style: none;
+}
+
+.btn-submit{
+    border-radius: 2rem;
+}
+
+.btn-submit:hover{
+    outline: none;
+}
+
+.btn-submit:focus{
+    outline: none;
+}
+
+.todolist-container{
+    width: 95%;
+    margin: 2rem auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.todo-container{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(248, 248, 248);
+    color: rgb(33, 33, 33);
+    padding: 0.3rem 1rem;
+    height: 2.5rem;
+    border-radius: 1rem;
+}
+
+.todo{
+    height: 1.5rem;
+    margin: auto 0;
+    font-size: 1rem;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.btn-cross{
+    background-color: transparent;
+    width:10%;
+    padding: 0;
+    margin: auto 0;
+    height: 2rem;
+}
+
+.btn-cross:hover{
+    border: none;
+}
+
+.btn-cross:focus{
+    outline: none;
+}
+
+.btn-cross img{
+    width:80%;
+}
